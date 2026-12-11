@@ -9,18 +9,18 @@
         {
             "name": "media.emby.EmbyServer",
             "buildsystem": "simple",
-            "build-commands": ["tar -xf emby-server-flatpak_4.10.2.0_${FLATPAK_ARCH}.tar.xz -C ${FLATPAK_DEST}"],
+            "build-commands": ["tar -xf emby-server-flatpak_4.10.3.0_${FLATPAK_ARCH}.tar.xz -C ${FLATPAK_DEST}"],
             "sources": [
                 {
                     "type": "file",
-                    "url": "https://github.com/MediaBrowser/Emby.Releases/releases/download/4.10.2.0/emby-server-flatpak_4.10.2.0_aarch64.tar.xz",
-                    "sha256": "6442e862e673774ffae9afc2b95c5aec8729951ba1c5037aecfd217a3e3e11fa",
+                    "url": "https://github.com/MediaBrowser/Emby.Releases/releases/download/4.10.3.0/emby-server-flatpak_4.10.3.0_aarch64.tar.xz",
+                    "sha256": "a41ab7739f8fcca36f6c8cadee0927c6715c2af0078dba951598d132aaf45018",
                     "only-arches": ["aarch64"]
                 },
                 {
                     "type": "file",
-                    "url": "https://github.com/MediaBrowser/Emby.Releases/releases/download/4.10.2.0/emby-server-flatpak_4.10.2.0_x86_64.tar.xz",
-                    "sha256": "d68ac6b17a126be821964b1a012095b941d17878fd0f224ebb4c3d3d8b400e1e",
+                    "url": "https://github.com/MediaBrowser/Emby.Releases/releases/download/4.10.3.0/emby-server-flatpak_4.10.3.0_x86_64.tar.xz",
+                    "sha256": "db45a658319dd4a397309a2f76229f52ac8343d518b7331ff757262722947148",
                     "only-arches": ["x86_64"]
                 }
             ]
